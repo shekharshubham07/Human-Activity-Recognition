@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large raw datasets (optional to ignore, keeps GitHub repository lightweight)
+# Initial data/
+# Processed Data/
+# Final Feature Sets/
